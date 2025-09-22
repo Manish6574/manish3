@@ -1,0 +1,48 @@
+<html>
+<body>
+
+<form>
+<fieldset>
+<legend>user personal information</legend>
+
+enter your full name:<br>
+<input type="text" value= "" <br><br>
+
+enter your E-mail: <br>
+<input type="text" value= "" <br> <br>
+
+enter your password:<br>
+<input type="text" value= "" <br> <br>
+
+enter your gender: <br>
+male
+<input type="radio" value= "yes"> 
+ 
+ female
+ 
+<input type="radio" value="yes">
+
+others
+<input type="radio" value="yes"><br> <br> 
+
+enter your date of birth:<br>
+<input type="date" value="date"> <br> <br>
+
+enter your adress:<br>
+<textarea rows="10" cols="20" name="describstion"> </textarea> <br> <br>
+
+<select> 
+<option value="english"> english</option>
+<option value="hindi"> hindi</option>
+<option value="maths"> maths</option>
+</select>
+
+<please upload your photograp>:
+<input type="file" name="fileupload" accept="image/*">
+
+</form>
+</body>
+</html>
+
+
+
